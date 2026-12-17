@@ -2,7 +2,7 @@
 
 - Publicación prevista: mar 18 may 2027 19:00 CST (sin programar; textos por aprobar).
 - Vídeo: `video/escalon-bajo-9x16-v100.mp4`, 45,0 s, 1080×1920, 30 fps, audio presente.
-- MD5: `67e9df3a8f3411c86383fdf3995d4ef0` · 1686722 bytes.
+- MD5: `ec07a14b2d2a4b55dff09bf95480f10a` · 1697663 bytes.
 - Cifra final: 12 peldaños = ×2 exacto.
 - Herramienta: Simulado con Python. Audio: Síntesis propia · sin muestras (la sonificación sustituye al tema CC0).
 - Métricas medidas: `{"razon_semitono": 1.059463, "bpm": 120}`

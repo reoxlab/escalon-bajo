@@ -256,13 +256,13 @@ def modelo_escalon_bajo():
         if k % 2 == 0:
             sumar(audio, bombo(amplitud=0.55), inicio)
     x = np.linspace(0, 1, 800)
-    series = [{"xs": x, "ys": np.floor(x * 12) / 12, "etiqueta": "y = ⌊x⌋: cada peldaño, un semitono"}]
+    series = [{"xs": x, "ys": np.floor(x * 12) / 12, "etiqueta": "y = suelo(x): cada peldaño, un semitono"}]
     razon = float(2 ** (1 / 12))
     return armar(
         "escalon-bajo", "El escalón es el bajo",
         "¿Cómo suena bajar por peldaños?", "Al final, el factor exacto por peldaño",
         "Simulado con Python", "curvas", {"series": series, "barrido": 8}, audio,
-        ("La función escalón no resbala: salta", "y = ⌊x⌋"),
+        ("La función escalón no resbala: salta", "y = suelo(x)"),
         ("Cada peldaño sube un semitono", "peldaños de 0,50 s · 120 BPM"),
         "Y doce peldaños hacen algo conocido…",
         ("Escalón contra rampa: salto contra resbalón", f"×{fmt(razon,4)} por semitono"),
